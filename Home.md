@@ -1,2 +1,2 @@
 Welcome to the qiniu-suits wiki!
-# qiniu-suits  
+# qiniu-java-suits  
